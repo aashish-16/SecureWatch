@@ -1,0 +1,7 @@
+2026-12-03 10:15:22 user=rahul status=failed
+2026-12-03 10:16:22 user=rahul status=failed
+
+invalid log entry
+2026-12-03 10:17:22 user=rahul status=unknown
+2026-12-03 10:18:22 name=rahul status=failed
+2026-12-03 10:19:22 user= status=failed
